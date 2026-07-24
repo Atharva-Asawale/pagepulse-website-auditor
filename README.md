@@ -13,12 +13,6 @@ PagePulse is a full-stack web application built for the Digital Heroes internshi
 
 ---
 
-## 📸 Screenshots
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
----
-
 ## 🌟 Key Features
 
 - **Instant URL Diagnostics:** Audits any HTTP/HTTPS website URL in milliseconds.
