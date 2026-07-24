@@ -8,15 +8,15 @@ PagePulse is a full-stack web application built for the Digital Heroes internshi
 
 | Layer | URL |
 |---|---|
-| **Frontend** | _Deployed URL will appear here after deployment_ |
-| **Backend API** | _Deployed API URL will appear here after deployment_ |
+| **Frontend** |https://pagepulse-website-auditor.vercel.app/|
+| **Backend API** | https://pagepulse-website-auditor.onrender.com |
 
 ---
 
 ## 📸 Screenshots
-
-> Screenshots will be captured and added here once the application is deployed. Planned captures: the empty homepage state, an audit result for a real domain, and the SEO score card with recommendations.
-
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
 ---
 
 ## 🌟 Key Features
